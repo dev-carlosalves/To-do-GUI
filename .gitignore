@@ -1,0 +1,23 @@
+# Arquivos temporários e compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Configurações de IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# NOTA: O arquivo tarefas.json NÃO deve ser ignorado de acordo com as especificações do projeto.
